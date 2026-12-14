@@ -1,8 +1,8 @@
 # MacOS Traffic Lights
 
-A [Windhawk](https://windhawk.net) mod that replaces the minimize, maximize and close buttons of Windows with macOS-style **traffic lights** (red, yellow, green).
+A [Windhawk](https://windhawk.net) mod that replaces the minimize, maximize and close buttons of Windows with macOS-style **traffic lights** (red, yellow, green), placed on the right side of the title bar.
 
-It works with classic Win32 apps, system apps such as File Explorer and Task Manager, and Electron/Chromium apps such as Discord.
+It works with classic Win32 apps and system apps such as File Explorer. Electron/Chromium apps are supported through an experimental cover mode (see [Known limitations](#known-limitations)).
 
 
 ## Features
@@ -25,11 +25,11 @@ Apps that were already open are picked up automatically within a moment. Program
 
 ## How it works
 
-**Regular windows** (Win32 apps, File Explorer, Task Manager, ...)
+**Regular windows** (Win32 apps, File Explorer, ...)
 
 The mod removes the `WS_SYSMENU` style, so DWM stops drawing the native caption buttons, and draws the dots in a small transparent window on top of the title bar. Because only the dots are drawn, it works over Mica, tabs and any other background. A window subclass keeps the style removed and keeps `Alt+F4` working.
 
-**Electron/Chromium apps** (Discord, Claude, ...)
+**Electron/Chromium apps** (experimental)
 
 These apps draw their own caption buttons, so removing a window style does not hide them. In *cover mode* the mod leaves the window alone and places an opaque patch over the buttons, in the color of the title bar (sampled from the screen), and draws the dots on top. Windows of class `Chrome_WidgetWin_*` are detected automatically. If another app draws its own buttons, the mod also checks after a moment whether the native buttons are still visible and switches to cover mode by itself.
 
@@ -62,9 +62,10 @@ You can change the list from the mod's **Advanced** tab in Windhawk. If you play
 ## Known limitations
 
 - Cover mode works best with a solid-color title bar. With gradients or transparency the patch may be visible.
+- Cover mode is experimental. It works in the Claude desktop app, but in some Electron apps (Discord, in my tests) the native buttons still show through the dots. Reports are welcome.
 - Snap Layouts (hovering the maximize button) is not available.
 - Apps that draw their own title bar in an unusual way may need to be excluded, or listed in *Always use cover mode*.
-- Dragging windows around may cause the controls to lag behind
+- Dragging windows around may lag the control behind a bit.
 
 ## Troubleshooting
 
