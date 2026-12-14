@@ -83,6 +83,9 @@ Replaces the minimize, maximize and close buttons with macOS-style traffic light
 
 - Cover mode works best with a solid-color title bar. Gradients or transparency can make
   the patch visible.
+- Cover mode is experimental. It works in the Claude desktop app, but in some Electron
+  apps (Discord, for example) the native buttons may still show through the dots.
+  Reports are welcome.
 - Browsers, Office, Teams, UWP apps (Settings, ...) and games are excluded by default:
   they draw their own title bars in ways that cannot be covered cleanly, or run anti-cheat.
   Add or remove programs in the Advanced tab of the mod.
