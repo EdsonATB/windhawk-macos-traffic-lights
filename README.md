@@ -1,6 +1,6 @@
 # MacOS Traffic Lights
 
-A [Windhawk](https://windhawk.net) mod that replaces the minimize, maximize and close buttons of Windows with macOS-style **traffic lights** (red, yellow, green), placed on the right side of the title bar.
+A [Windhawk](https://windhawk.net) mod that replaces the minimize, maximize and close buttons of Windows with macOS-style **traffic lights** (red, yellow, green).
 
 It works with classic Win32 apps, system apps such as File Explorer and Task Manager, and Electron/Chromium apps such as Discord.
 
@@ -64,6 +64,7 @@ You can change the list from the mod's **Advanced** tab in Windhawk. If you play
 - Cover mode works best with a solid-color title bar. With gradients or transparency the patch may be visible.
 - Snap Layouts (hovering the maximize button) is not available.
 - Apps that draw their own title bar in an unusual way may need to be excluded, or listed in *Always use cover mode*.
+- Dragging windows around may cause the controls to lag behind
 
 ## Troubleshooting
 
