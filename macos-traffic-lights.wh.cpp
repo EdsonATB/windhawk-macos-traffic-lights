@@ -4,7 +4,7 @@
 // @description     Replaces the minimize, maximize and close buttons with macOS-style traffic lights. Works with Win32, system and Electron/Chromium apps, with configurable size, spacing and position.
 // @version         1.0.0
 // @author          EdsonATB
-// @github          https://github.com/EdsonATB/windhawk-macos-traffic-lights
+// @github          https://github.com/EdsonATB
 // @homepage        https://github.com/EdsonATB/windhawk-macos-traffic-lights
 // @include         *
 // @exclude         dwm.exe
